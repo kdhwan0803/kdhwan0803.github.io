@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kdhwan0803.github.io/fitstat/sitemap.xml
